@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">SharkDroid</string>
+    <string name="subtitle_version">Wireshark %1$s · arm64</string>
+    <string name="more_options">گزینه‌های بیشتر</string>
+
+    <!-- actions -->
+    <string name="action_autoscroll">پیمایش خودکار</string>
+    <string name="action_back">بازگشت</string>
+    <string name="action_cancel">لغو</string>
+    <string name="action_change">تغییر</string>
+    <string name="action_clear">پاک کردن فهرست بسته‌ها</string>
+    <string name="action_clear_filter">پاک کردن فیلتر</string>
+    <string name="action_clear_history">پاک کردن</string>
+    <string name="action_close">بستن</string>
+    <string name="action_collapse_all">جمع کردن همه</string>
+    <string name="action_copy">کپی</string>
+    <string name="action_copy_all">کپی همه</string>
+    <string name="action_copy_command">کپی دستور</string>
+    <string name="action_copy_details">کپی جزئیات به‌صورت متن</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_details">جزئیات</string>
+    <string name="action_diagnostics">عیب‌یابی</string>
+    <string name="action_expand_all">باز کردن همه</string>
+    <string name="action_export">خروجی گرفتن…</string>
+    <string name="action_follow_tcp">دنبال کردن جریان TCP</string>
+    <string name="action_follow_udp">دنبال کردن جریان UDP</string>
+    <string name="action_jump_latest">پرش به آخرین</string>
+    <string name="action_ok">تأیید</string>
+    <string name="action_open">باز کردن</string>
+    <string name="action_open_file">باز کردن فایل</string>
+    <string name="action_refresh">تازه‌سازی</string>
+    <string name="action_retry">تلاش مجدد</string>
+    <string name="action_saved">ضبط‌های ذخیره‌شده</string>
+    <string name="action_settings">تنظیمات</string>
+    <string name="action_share">اشتراک‌گذاری…</string>
+    <string name="action_start">شروع</string>
+    <string name="action_start_capture">شروع ضبط</string>
+    <string name="action_stats">آمار</string>
+    <string name="action_stop">توقف</string>
+    <string name="action_stream_pc">ارسال به Wireshark دسکتاپ</string>
+    <string name="action_undo">واگرد</string>
+    <string name="state_starting">در حال شروع…</string>
+    <string name="state_stopping">در حال توقف…</string>
+
+    <!-- main screen -->
+    <string name="label_interface">رابط ضبط</string>
+    <string name="filter_hint">فیلتر نمایش، مثلاً dns || tls</string>
+    <string name="filter_valid">فیلتر معتبر</string>
+    <string name="filter_invalid">فیلتر نامعتبر</string>
+    <string name="filter_valid_hint">فیلتر معتبر است. برای اعمال آن، کلید جستجو روی صفحه‌کلید را فشار دهید.</string>
+    <string name="filter_recent">اخیر</string>
+    <string name="filter_suggestions">پیشنهادها</string>
+    <string name="stat_packets">بسته‌ها</string>
+    <string name="stat_bytes">داده</string>
+    <string name="stat_duration">مدت</string>
+    <string name="stat_rate">نرخ میانگین</string>
+    <string name="stat_rate_value">%1$s بسته/ثانیه</string>
+    <string name="empty_title">آماده ضبط</string>
+    <string name="empty_body">یک رابط انتخاب کنید و روی «شروع ضبط» ضربه بزنید، یا یک فایل pcap / pcapng موجود را باز کنید.</string>
+    <string name="empty_waiting_title">در انتظار بسته‌ها</string>
+    <string name="empty_waiting_body">در حال گوش دادن روی %1$s. بسته‌ها با رسیدن اینجا ظاهر می‌شوند.</string>
+    <string name="empty_filtered_title">هیچ بستهٔ منطبقی نیست</string>
+    <string name="empty_filtered_body">هیچ بسته‌ای با فیلتر نمایش فعلی مطابقت ندارد. فیلتر را پاک کنید یا تغییر دهید تا موارد بیشتری ببینید.</string>
+    <string name="root_needed_title">برای ضبط زنده به دسترسی روت نیاز است</string>
+    <string name="root_needed_body">SharkDroid را در Magisk / KernelSU / APatch مجاز کنید، سپس روی «تلاش مجدد» ضربه بزنید. همچنان می‌توانید فایل‌های ضبط موجود را باز کنید.</string>
+    <string name="ctx_filter_value">فیلتر: %1$s</string>
+    <string name="ctx_copy_row">کپی ردیف</string>
+
+    <!-- interface picker -->
+    <string name="sheet_iface_title">رابط ضبط</string>
+    <string name="sheet_iface_body">وای‌فای معمولاً wlan0 است و دادهٔ موبایل rmnet_data*.</string>
+    <string name="iface_group_active">فعال</string>
+    <string name="iface_group_inactive">غیرفعال</string>
+    <string name="iface_no_addr">بدون آدرس IP</string>
+    <string name="iface_any_desc">همهٔ رابط‌ها (ضبط cooked لینوکس)</string>
+    <string name="ifstate_up">بالا</string>
+    <string name="ifstate_noaddr">بالا · بدون آدرس</string>
+    <string name="ifstate_down">پایین</string>
+    <string name="iftype_any">همه</string>
+    <string name="iftype_wifi">وای‌فای</string>
+    <string name="iftype_wifi_direct">وای‌فای دایرکت</string>
+    <string name="iftype_cellular">سلولی</string>
+    <string name="iftype_vpn">VPN</string>
+    <string name="iftype_loopback">حلقهٔ برگشتی</string>
+    <string name="iftype_usb">اشتراک‌گذاری USB</string>
+    <string name="iftype_bluetooth">بلوتوث</string>
+    <string name="iftype_ethernet">اترنت</string>
+    <string name="iftype_virtual">مجازی</string>
+    <string name="iftype_monitor">مانیتور</string>
+    <string name="iftype_other">سایر</string>
+
+    <!-- start capture sheet -->
+    <string name="sheet_start_title">ضبط جدید</string>
+    <string name="capture_filter_label">فیلتر ضبط (BPF، اختیاری)</string>
+    <string name="capture_filter_help">توسط کرنل هنگام ضبط اعمال می‌شود، مثلاً tcp port 443</string>
+    <string name="start_info">طول اسنپ‌شات %1$s بایت. بسته‌ها در فضای خصوصی برنامه ذخیره می‌شوند؛ ضبط در پس‌زمینه ادامه می‌یابد تا اینجا یا از اعلان آن را متوقف کنید.</string>
+
+    <!-- detail -->
+    <string name="detail_title">فریم %1$d</string>
+    <string name="detail_failed">امکان تجزیهٔ این بسته وجود نداشت</string>
+    <string name="hex_title">بایت‌ها</string>
+    <string name="hex_total">%1$d بایت</string>
+    <string name="hex_selection">آفست %1$d · %2$d بایت</string>
+    <string name="hex_source">منبع داده</string>
+    <string name="ctx_apply_filter">اعمال به‌عنوان فیلتر</string>
+    <string name="ctx_copy_filter">کپی به‌عنوان فیلتر</string>
+    <string name="ctx_copy_value">کپی مقدار</string>
+    <string name="ctx_copy_line">کپی خط</string>
+    <string name="follow_tcp_title">جریان TCP شمارهٔ %1$d</string>
+    <string name="follow_udp_title">جریان UDP شمارهٔ %1$d</string>
+
+    <!-- saved -->
+    <string name="saved_title">ضبط‌های ذخیره‌شده</string>
+    <string name="saved_subtitle">فضای خصوصی برنامه · برای حذف به چپ بکشید</string>
+    <string name="saved_empty_title">هیچ ضبط ذخیره‌شده‌ای نیست</string>
+    <string name="saved_empty_body">ضبط‌هایی که ثبت یا وارد می‌کنید اینجا نگه داشته می‌شوند (خصوصی این برنامه) تا وقتی که آن‌ها را به اشتراک بگذارید، خروجی بگیرید یا حذف کنید.</string>
+    <string name="saved_live">در حال ضبط</string>
+    <string name="saved_current">باز</string>
+    <string name="share_title">اشتراک‌گذاری %1$s</string>
+
+    <!-- statistics -->
+    <string name="stats_title">آمار</string>
+    <string name="stats_protocols">پروتکل‌ها</string>
+    <string name="stats_protocols_note">پروتکل‌های برتر در فهرست بسته‌ها (پس از فیلتر نمایش).</string>
+    <string name="stats_reports">گزارش‌های tshark</string>
+    <string name="report_running">در حال اجرای tshark…</string>
+    <string name="report_empty">(بدون نتیجه)</string>
+    <string name="rep_phs">سلسله‌مراتب پروتکل</string>
+    <string name="rep_phs_d">فریم‌ها و بایت‌ها در هر لایهٔ پروتکل</string>
+    <string name="rep_conv_ip">مکالمات · IPv4</string>
+    <string name="rep_conv_ipv6">مکالمات · IPv6</string>
+    <string name="rep_conv_tcp">مکالمات · TCP</string>
+    <string name="rep_conv_udp">مکالمات · UDP</string>
+    <string name="rep_conv_d">ترافیک بین هر جفت نقطهٔ پایانی</string>
+    <string name="rep_endpoints">نقاط پایانی · IPv4</string>
+    <string name="rep_endpoints_d">بسته‌ها و بایت‌ها به ازای هر آدرس</string>
+    <string name="rep_expert">اطلاعات کارشناسی</string>
+    <string name="rep_expert_d">خطاها، هشدارها و یادداشت‌های یافت‌شده توسط تجزیه‌کننده‌ها</string>
+    <string name="rep_dns_q">پرس‌وجوهای DNS</string>
+    <string name="rep_dns_q_d">هر نامی که این دستگاه جستجو کرده</string>
+    <string name="rep_sni">نام‌های سرور TLS (SNI)</string>
+    <string name="rep_sni_d">به کدام میزبان‌ها اتصال TLS برقرار شده</string>
+    <string name="rep_http">درخواست‌های HTTP</string>
+    <string name="rep_http_d">درخواست‌های HTTP متن‌ساده بر اساس میزبان و URI</string>
+    <string name="rep_dns_stats">آمار DNS</string>
+    <string name="rep_dns_stats_d">انواع پرس‌وجو، کدهای پاسخ و زمان‌بندی‌ها</string>
+    <string name="rep_io">I/O در ثانیه</string>
+    <string name="rep_io_d">فریم‌ها و بایت‌ها در بازه‌های ۱ ثانیه‌ای</string>
+
+    <!-- settings -->
+    <string name="settings_title">تنظیمات</string>
+    <string name="settings_appearance">ظاهر</string>
+    <string name="settings_theme">تم</string>
+    <string name="theme_system">سیستم</string>
+    <string name="theme_light">روشن</string>
+    <string name="theme_dark">تاریک</string>
+    <string name="settings_dynamic">رنگ پویا</string>
+    <string name="settings_dynamic_d">استفاده از رنگ‌های پس‌زمینهٔ شما (Material You)</string>
+    <string name="settings_dynamic_na">نیاز به اندروید ۱۲ یا بالاتر دارد</string>
+    <string name="settings_capture">ضبط</string>
+    <string name="settings_snaplen">طول اسنپ‌شات</string>
+    <string name="settings_snaplen_d">%1$s بایت به ازای هر بسته</string>
+    <string name="bytes_value">%1$s بایت</string>
+    <string name="settings_autoscroll">پیمایش خودکار</string>
+    <string name="settings_autoscroll_d">دنبال کردن بسته‌های جدید در حین ضبط زنده</string>
+    <string name="settings_resolution">وضوح نام: خاموش</string>
+    <string name="settings_resolution_d">آدرس‌ها هرگز به نام میزبان تبدیل نمی‌شوند، بنابراین برنامه خودش هیچ جستجوی DNS انجام نمی‌دهد.</string>
+    <string name="settings_privacy">حریم خصوصی و امنیت</string>
+    <string name="settings_security">چگونه SharkDroid از شما محافظت می‌کند</string>
+    <string name="settings_security_d">فقط dumpcap به‌عنوان روت اجرا می‌شود، از طریق یک کمک‌کنندهٔ کوچک که هر آرگومان را اعتبارسنجی می‌کند (بدون شل). بسته‌ها توسط tshark در یک فرآیند ایزولهٔ سندباکس تجزیه می‌شوند. بدون مجوز اینترنت، بدون تله‌متری؛ ضبط‌ها در فضای خصوصی برنامه می‌مانند مگر اینکه آن‌ها را به اشتراک بگذارید یا خروجی بگیرید.</string>
+    <string name="settings_about">درباره</string>
+    <string name="settings_version">نسخه %1$s · Wireshark %2$s</string>
+    <string name="licenses_title">مجوزهای متن‌باز</string>
+    <string name="licenses_d">اعلان‌های GPL، LGPL و سایر برای اجزای همراه</string>
+    <string name="licenses_intro">SharkDroid نرم‌افزار آزاد تحت مجوز عمومی همگانی گنو نسخهٔ ۲ یا بعد است. اجزای زیر را همراه دارد که بدون تغییر (به‌جز وصله‌های کوچک قابلیت حمل) از منابع رسمی ساخته شده‌اند. برای خواندن مجوز هر کدام روی آن ضربه بزنید.</string>
+
+    <!-- diagnostics -->
+    <string name="diag_d">روت، سندباکس، رابط‌ها و آخرین گزارش dumpcap</string>
+    <string name="diag_root">دسترسی روت</string>
+    <string name="diag_root_ok">اعطا شده</string>
+    <string name="diag_root_denied">اعطا نشده</string>
+    <string name="diag_root_checking">در حال بررسی…</string>
+    <string name="diag_sandbox">سندباکس تجزیه</string>
+    <string name="diag_sandbox_ok">فرآیند ایزوله (uid %1$d)</string>
+    <string name="diag_sandbox_fallback">در دسترس نیست، به‌جای آن به‌عنوان UID برنامه اجرا می‌شود (%1$s)</string>
+    <string name="diag_sandbox_unused">هنوز استفاده نشده</string>
+    <string name="diag_libdir">ابزارهای بومی</string>
+    <string name="diag_ifaces">رابط‌ها</string>
+    <string name="diag_ifaces_count">%1$d رابط</string>
+    <string name="diag_dumpcap_log">آخرین خروجی dumpcap</string>
+    <string name="diag_none">(هیچ)</string>
+    <string name="stream_body">گوشی را با USB دیباگ فعال از طریق USB وصل کنید، سپس این دستور را روی رایانهٔ خود اجرا کنید (در ویندوز از cmd.exe یا مسیر کامل Wireshark.exe استفاده کنید):</string>
+    <string name="stream_note">داده فقط از طریق اتصال adb مجاز منتقل می‌شود؛ SharkDroid هرگز پورت شبکه باز نمی‌کند. برای توقف، Wireshark را ببندید یا Ctrl+C را فشار دهید.</string>
+
+    <!-- messages -->
+    <string name="msg_bad_capture_filter">فیلترهای ضبط فقط می‌توانند شامل کاراکترهای ASCII قابل چاپ باشند (حداکثر ۲۰۴۸ کاراکتر)</string>
+    <string name="msg_bad_display_filter">فیلتر نمایش شامل کاراکترهای نامعتبر است</string>
+    <string name="msg_cannot_delete_live">این فایل در حال ضبط است و نمی‌توان آن را حذف کرد</string>
+    <string name="msg_capture_not_started">ضبط شروع نشد (کد خروج %1$d):\n%2$s</string>
+    <string name="msg_copied">کپی شد</string>
+    <string name="msg_deleted">%1$s حذف شد</string>
+    <string name="msg_dumpcap_exit">dumpcap با کد %1$d خارج شد:\n%2$s</string>
+    <string name="msg_export_failed">خروجی گرفتن ناموفق بود: %1$s</string>
+    <string name="msg_exported">%1$s خروجی گرفته شد</string>
+    <string name="msg_iface_failed">خواندن رابط‌ها ممکن نبود: %1$s</string>
+    <string name="msg_import_failed">وارد کردن ناموفق بود: %1$s</string>
+    <string name="msg_importing">در حال وارد کردن %1$s…</string>
+    <string name="msg_no_file">هنوز چیزی ضبط یا باز نشده</string>
+    <string name="msg_open_failed">باز کردن فایل ممکن نبود: %1$s</string>
+    <string name="msg_size_limit">فایل ضبط به حد %1$s رسید و متوقف شد</string>
+    <string name="msg_stop_first">ابتدا ضبط فعلی را متوقف کنید</string>
+    <string name="msg_su_denied">su رد شد یا در دسترس نیست. به SharkDroid در Magisk / KernelSU دسترسی روت بدهید.</string>
+    <string name="msg_su_failed">اجرای su ممکن نبود: %1$s\nمطمئن شوید دستگاه روت شده و SharkDroid در Magisk / KernelSU مجاز است.</string>
+    <string name="msg_tshark_exit">tshark با کد %1$d خارج شد:\n%2$s</string>
+    <string name="msg_tshark_failed">شروع tshark ممکن نبود: %1$s</string>
+
+    <!-- notification -->
+    <string name="notif_channel">وضعیت ضبط</string>
+    <string name="notif_title">SharkDroid در حال ضبط است</string>
+    <string name="notif_text">رابط: %1$s</string>
+
+    <string-array name="filter_suggestion_desc">
+        <item>جستجوها و پاسخ‌های DNS</item>
+        <item>TLS Client Hello (اتصالات TLS جدید)</item>
+        <item>درخواست‌های HTTP متن‌ساده</item>
+        <item>ترافیک QUIC / HTTP/3</item>
+        <item>ترافیک پورت HTTPS</item>
+        <item>بازنشانی‌ها، سگمنت‌های ازدست‌رفته و سایر مشکلات TCP</item>
+        <item>پینگ و خطاهای ICMP</item>
+        <item>وضوح آدرس</item>
+        <item>پنهان کردن نویز پس‌زمینهٔ رایج</item>
+        <item>فقط فریم‌های بزرگ</item>
+    </string-array>
+</resources>
