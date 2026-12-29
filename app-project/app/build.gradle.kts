@@ -52,7 +52,7 @@ android {
 
     androidResources {
         // Only ship the languages the UI is translated into.
-        localeFilters += listOf("en", "zh")
+        localeFilters += listOf("en", "fa", "zh")
     }
 
     packaging {
