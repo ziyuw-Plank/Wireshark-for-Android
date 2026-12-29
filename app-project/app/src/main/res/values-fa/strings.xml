@@ -112,7 +112,7 @@
 
     <!-- saved -->
     <string name="saved_title">ضبط‌های ذخیره‌شده</string>
-    <string name="saved_subtitle">فضای خصوصی برنامه · برای حذف به چپ بکشید</string>
+    <string name="saved_subtitle">فضای خصوصی برنامه · برای حذف به راست بکشید</string>
     <string name="saved_empty_title">هیچ ضبط ذخیره‌شده‌ای نیست</string>
     <string name="saved_empty_body">ضبط‌هایی که ثبت یا وارد می‌کنید اینجا نگه داشته می‌شوند (خصوصی این برنامه) تا وقتی که آن‌ها را به اشتراک بگذارید، خروجی بگیرید یا حذف کنید.</string>
     <string name="saved_live">در حال ضبط</string>
